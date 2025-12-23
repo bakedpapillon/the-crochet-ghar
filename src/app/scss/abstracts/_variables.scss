@@ -11,21 +11,6 @@ $f_crochet: var(--font-crochet), sans-serif;
 $f_hapsha_sophia_script: var(--font-hapsha-sophia-script), sans-serif;
 $roboto: var(--font-roboto), sans-serif;
 
-$f_t1_2kg: var(--font-t1), sans-serif;
-$f_t1_3kg: var(--font-t1-3kg);
-$f_t1_4kg: var(--font-t1-4kg);
-$f_t1_5kg: var(--font-t1-5kg);
-$f_t1_6kg: var(--font-t1-6kg);
-
-$f_reiswar: var(--font-reiswar), sans-serif;
-
-$f_rische: var(--font-rische);
-
-$f_helvetica: var(--font-helvetica-regular);
-$f_helvetica_light: var(--font-helvetica-light);
-$f_helvetica_medium: var(--font-helvetica-medium);
-$f_helvetica_bold: var(--font-helvetica-bold);
-
 $f_geist_mono: var(--font-geist-mono);
 $f_geist_sans: var(--font-geist-sans);
 
@@ -45,60 +30,8 @@ $f_geist_sans: var(--font-geist-sans);
   font-family: $roboto;
 }
 
-@mixin font_t1_2kg {
-  font-family: $f_t1_2kg;
-}
-
-@mixin font_t1_3kg {
-  font-family: $f_t1_3kg;
-}
-
 @mixin font_t1_4kg {
   font-family: $f_t1_4kg;
-}
-
-@mixin font_t1_5kg {
-  font-family: $f_t1_5kg;
-}
-
-@mixin font_t1_6kg {
-  font-family: $f_t1_6kg;
-}
-
-@mixin font_helvetica_regular {
-  font-family: $f_helvetica;
-}
-
-@mixin font_helvetica_light {
-  font-family: $f_helvetica_light;
-}
-
-@mixin font_helvetica_medium {
-  font-family: $f_helvetica_medium;
-}
-
-@mixin font_helvetica_bold {
-  font-family: $f_helvetica_bold;
-}
-
-@mixin rische {
-  font-family: $f_rische;
-  font-weight: 100;
-}
-
-@mixin font_reiswar_light {
-  font-family: $f_reiswar;
-  font-weight: 300;
-}
-
-@mixin font_reiswar_medium {
-  font-family: $f_reiswar;
-  font-weight: 500;
-}
-
-@mixin font_reiswar_bold {
-  font-family: $f_reiswar;
-  font-weight: 700;
 }
 
 @mixin geist_mono_regular {
