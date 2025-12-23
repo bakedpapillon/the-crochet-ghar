@@ -1,0 +1,20 @@
+@use "../../../app/scss/abstracts" as *;
+
+#Header {
+  @include full_width;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: $c_secondary;
+
+  .logo_container {
+    width: rem(60);
+    aspect-ratio: 1 / 1;
+    position: relative;
+
+    img {
+      object-fit: contain;
+    }
+  }
+}

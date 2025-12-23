@@ -1,0 +1,212 @@
+@use "./functions" as *;
+
+//*----> variables
+
+//*----> fonts
+
+$f_lato: var(--font-lato), sans-serif;
+$f_anek_devanagari: var(--font-anek-devanagari), sans-serif;
+$f_jungle_giant_script: var(--font-jungle-giant-script), sans-serif;
+$f_crochet: var(--font-crochet), sans-serif;
+$f_hapsha_sophia_script: var(--font-hapsha-sophia-script), sans-serif;
+$roboto: var(--font-roboto), sans-serif;
+
+$f_t1_2kg: var(--font-t1), sans-serif;
+$f_t1_3kg: var(--font-t1-3kg);
+$f_t1_4kg: var(--font-t1-4kg);
+$f_t1_5kg: var(--font-t1-5kg);
+$f_t1_6kg: var(--font-t1-6kg);
+
+$f_reiswar: var(--font-reiswar), sans-serif;
+
+$f_rische: var(--font-rische);
+
+$f_helvetica: var(--font-helvetica-regular);
+$f_helvetica_light: var(--font-helvetica-light);
+$f_helvetica_medium: var(--font-helvetica-medium);
+$f_helvetica_bold: var(--font-helvetica-bold);
+
+$f_geist_mono: var(--font-geist-mono);
+$f_geist_sans: var(--font-geist-sans);
+
+@mixin f_hapsha_sophia_script {
+  font-family: $f_hapsha_sophia_script;
+}
+
+@mixin f_jungle_giant_script {
+  font-family: $f_jungle_giant_script;
+}
+
+@mixin f_crochet {
+  font-family: $f_crochet;
+}
+
+@mixin f_roboto {
+  font-family: $roboto;
+}
+
+@mixin font_t1_2kg {
+  font-family: $f_t1_2kg;
+}
+
+@mixin font_t1_3kg {
+  font-family: $f_t1_3kg;
+}
+
+@mixin font_t1_4kg {
+  font-family: $f_t1_4kg;
+}
+
+@mixin font_t1_5kg {
+  font-family: $f_t1_5kg;
+}
+
+@mixin font_t1_6kg {
+  font-family: $f_t1_6kg;
+}
+
+@mixin font_helvetica_regular {
+  font-family: $f_helvetica;
+}
+
+@mixin font_helvetica_light {
+  font-family: $f_helvetica_light;
+}
+
+@mixin font_helvetica_medium {
+  font-family: $f_helvetica_medium;
+}
+
+@mixin font_helvetica_bold {
+  font-family: $f_helvetica_bold;
+}
+
+@mixin rische {
+  font-family: $f_rische;
+  font-weight: 100;
+}
+
+@mixin font_reiswar_light {
+  font-family: $f_reiswar;
+  font-weight: 300;
+}
+
+@mixin font_reiswar_medium {
+  font-family: $f_reiswar;
+  font-weight: 500;
+}
+
+@mixin font_reiswar_bold {
+  font-family: $f_reiswar;
+  font-weight: 700;
+}
+
+@mixin geist_mono_regular {
+  font-family: $f_geist_mono;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+@mixin geist_sans_regular {
+  font-family: $f_geist_sans;
+  font-weight: 400;
+}
+
+@mixin geist_sans_light {
+  font-family: $f_geist_sans;
+  font-weight: 300;
+}
+
+@mixin geist_sans_bold {
+  font-family: $f_geist_sans;
+  font-weight: 700;
+}
+
+//*----> colors
+
+$c_gray: #84837f;
+//$c_green: #03c147;
+$c_green: #007500;
+//$c_accent: #5cb6eb;
+//$c_secondary: #fed001;
+//$c_primary: #d92e1c;
+$c_offLight: #fff3ee;
+$c_offDark: #0a0a0a;
+$c_orange: #fe8a3d;
+$c_purple: #7649be;
+$c_seaBlue: #214287;
+$c_text_primaryBlue: #0a369d;
+$c_text_secondaryBorder: rgba(255, 255, 255, 0.4);
+
+$c_primary: #eda585;
+$c_secondary: #c86d49;
+$c_accent: #346095;
+$c_tertiary: #dea6af;
+
+$c_text_primary: #1d1d1f;
+$c_text_secondary: #e4e1d0;
+
+$c_stroke_primary: rem(2) solid rgba($c_secondary, 0.75);
+$c_stroke_secondary: rem(2) solid rgba($c_primary, 0.5);
+
+$b_radius_primary: rem(12);
+
+//*----> easing
+
+$e_quart: cubic-bezier(0.76, 0, 0.24, 1);
+
+//*----> full_width
+
+@mixin full_width {
+  width: 100vw;
+  max-width: 100%;
+  padding-inline: 4vw;
+
+  @include breakpoint(large) {
+    padding-inline: 12vw;
+  }
+
+  @include breakpoint(xxlarge) {
+    padding-inline: 20vw;
+  }
+}
+
+@mixin agent_main {
+  width: 100vw;
+  max-width: 100%;
+  padding-inline: 4vw;
+
+  @include breakpoint(medium) {
+    width: rem(500);
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@mixin full_padding_inline {
+  padding-inline: 4vw;
+
+  @include breakpoint(medium) {
+    padding-inline: 8vw;
+  }
+
+  @include breakpoint(large) {
+    padding-inline: 13vw;
+  }
+
+  @include breakpoint(xxlarge) {
+    padding-inline: 20vw;
+  }
+}
+
+.hero_height_fix {
+  height: calc(100vh - rem(80));
+
+  @include breakpoint(large) {
+    height: calc(100vh - rem(100));
+  }
+}
+
+@mixin text_muted {
+  color: $c_secondary-text;
+}
