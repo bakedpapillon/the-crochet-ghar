@@ -36,7 +36,7 @@ const crochet = localFont({
 });
 
 const hapshaSophiaScript = localFont({
-  src: "./fonts/HapshaSophiaScript.ttf",
+  src: "./fonts/hapshaSophiaScript.ttf",
   variable: "--font-hapsha-sophia-script",
   display: "swap",
 });
